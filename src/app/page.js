@@ -14,31 +14,31 @@ export default function Home() {
           priority
         />
         <div className={styles.intro}>
-          <h1>To get started, edit the page.js file.</h1>
+          <h1>Première approche de Next.JS</h1>
           <p>
-            Looking for a starting point or more instructions? Head over to{" "}
+            Consultez mon {" "}
             <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
+              href="https://github.com/dang-thanh-toan"
               target="_blank"
               rel="noopener noreferrer"
             >
-              Templates
+               GitHub
             </a>{" "}
-            or the{" "}
+            ou mon {" "}
             <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
+              href="https://tdpro.alwaysdata.net/cv_dang.pdf"
               target="_blank"
               rel="noopener noreferrer"
             >
-              Learning
-            </a>{" "}
-            center.
+              CV
+            </a>
+            .
           </p>
         </div>
         <div className={styles.ctas}>
           <a
             className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
+            href="https://www.linkedin.com/in/thanh-toan-dang/"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -49,7 +49,7 @@ export default function Home() {
               width={16}
               height={16}
             />
-            Deploy Now
+            Linkedin
           </a>
           <a
             className={styles.secondary}
